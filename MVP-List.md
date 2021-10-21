@@ -13,7 +13,7 @@ Homi is an clone of Esty-is an online marketplace where independent artists and 
 * All users will be able to add items to their shopping cart.
 * Users will be able to check out items in the shopping cart by login or checkout as guests.
 * Users will be able to update quantity of a cart item from the cart.
-## 5. Comments / Reviews (1.5 days)
+## 5. Comments / Reviews (1 days)
 * Logged in users will be able to write reviews for products.
 * Users will be able to edit their own reviews.
 ## 6. Search (2 days)
