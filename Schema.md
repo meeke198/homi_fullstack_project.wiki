@@ -15,7 +15,7 @@
 * index on name
 * index on session_token, unique: true
 
-##  Products
+##  products
 | Column name           | Data type | Details               |
 |-----------------------|-----------|-----------------------|
 | `id`                  | integer   | not null, primary key |
@@ -28,7 +28,7 @@
 | `updated_at`          | datetime  | not null              |
 * index on product_name, product_category, image_url
 
-## Reviews
+## reviews
 
 | Column name  | Data type | Details               |
 |--------------|-----------|-----------------------|
