@@ -13,30 +13,80 @@
 | `updated_at`      | datetime  | not null                  |
 
 * index on email, unique: true
-* index on name
 * index on session_token, unique: true
+* association: has_one cart
+* association: has_many products_listings
+* association: has_many reviews
 
 ##  products
-| Column name           | Data type | Details               |
-|-----------------------|-----------|-----------------------|
-| `id`                  | integer   | not null, primary key |
-| `product_name`        | string    | not null, indexed     |
-| `product_category`    | string    | not null, indexed     |
-| `labor_estimate`      | string    | not null              |
-| `image_url`           | string    | not null, indexed     |
-| `product_description` | text      | not null, limit 200   |
-| `created_at`          | datetime  | not null              |
-| `updated_at`          | datetime  | not null              |
-* index on product_name, product_category, image_url
+| Column name           | Data type | Details                             |
+|-----------------------|-----------|-------------------------------------|
+| `id`                  | integer   | not null, primary key               |
+| `product_name`        | string    | not null                            |
+| `category_id`         | integer   | not null, indexed, foreign key      |
+| `labor_estimate`      | string    | not null                            |
+| `price`               | integer   | not null                            |
+| `image_url`           | string    | not null, indexed                   |
+| `description`         | text      | not null, limit 200                 |
+| `seller_id`           | integer   | not null,indexed,unique, foreign key|
+| `created_at`          | datetime  | not null                            |
+| `updated_at`          | datetime  | not null                            |
+* index on: category_id, uneque: true
+* index on: seller_id, uneque: true
+* association: belongs_to seller
+* association: has_many reviews
+
+##category
+| Column name     | Data type | Details               |
+|-----------------|-----------|-----------------------|
+| `id`            | integer   | not null, primary key |
+| `category_name` | string    | not null              |
+| `created_at`    | datetime  | not null              |
+| `updated_at`    | datetime  | not null              |
+
+* association: has_many products
+
+##cart
+| Column name | Data type | Details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, primary key          |
+| `user_id`   | integer   | not null, indexed, foreign key |
+| `created_at`| datetime  | not null                       |
+| `updated_at`| datetime  | not null                       |
+
+* index on: user_id
+* association: has_many cart_items
+* association: belongs_to user
+
+## cart_items
+| Column name | Data type| Details                                |
+|-------------|----------|----------------------------------------|
+| `id`        | integer  | not null, primary key                  |
+| `cart_id`   | integer  | not null, unique, indexed, foreign key |
+| `product_id`| integer  | not null, unique, indexed, foreign key |
+| `quantity`  | integer  | not null                               |
+| `created_at`| datetime | not null                               |
+| `updated_at`| datetime | not null                               |
+
+* index on: cart_id, unique: true
+* index on: product_id, unique: true
+* association: belongs_to product
+* association: has_one cart
+
 
 ## reviews
 
-| Column name  | Data type | Details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `content`    | text      | not null              |
-| `user_id`    | integer   | not null              |
-| `product_id` | integer   | not null, indexed     |
-| `created_at` | datetime  | not null              |
+| Column name   | Data type | Details                                |
+|---------------|-----------|----------------------------------------|
+| `id`          | integer   | not null, primary key                  |
+| `reviewer_id` | integer   | not null, unique, indexed, foreign key |
+| `product_id`  | integer   | not null, unique, indexed, foreign key |
+| `content`     | text      | not null                               |
+| `rating`      | integer   | not null                               |
+| `created_at`  | datetime  | not null                               |
+| `updated_at`  | datetime  | not null                               |
 
-* index on product_id
+* index on: product_id, unique: true
+* index on: reviewer_id, unique: true
+* association: belongs_to reviewer
+* association: belongs_to product
