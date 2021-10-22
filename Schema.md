@@ -36,7 +36,7 @@
 * association: belongs_to seller
 * association: has_many reviews
 
-##category
+## category
 | Column name     | Data type | Details               |
 |-----------------|-----------|-----------------------|
 | `id`            | integer   | not null, primary key |
@@ -46,7 +46,7 @@
 
 * association: has_many products
 
-##cart
+## cart
 | Column name | Data type | Details                        |
 |-------------|-----------|--------------------------------|
 | `id`        | integer   | not null, primary key          |
@@ -58,7 +58,8 @@
 * association: has_many cart_items
 * association: belongs_to user
 
-## cart_items
+## cartItems
+
 | Column name | Data type| Details                                |
 |-------------|----------|----------------------------------------|
 | `id`        | integer  | not null, primary key                  |
