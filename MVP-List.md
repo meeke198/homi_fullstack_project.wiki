@@ -12,18 +12,18 @@ Homi is an clone of Esty-is an online marketplace where independent artists and 
 ## 4. Shopping Cart (2 days)
 * All users will be able to add items to their shopping cart.
 * Users will be able to check out items in the shopping cart by login or checkout as guests.
-* Users will be able to update quantity of a cart item from the cart.
-## 5. Comments / Reviews (1 days)
+* Users will be able to add/ remove cart items in their cart.
+## 5. Reviews (1 days)
 * Logged in users will be able to write reviews for products.
 * Users will be able to edit their own reviews.
 ## 6. Search (2 days)
-* All users will be able to look up items by product name, categories.
+* All users will be able to look up items by product name
+* All users will be able to look up items by category.
 ## 7. Production README (0.5 days)
 * Brief explanation of what the app is and does.
-* How to start development environment
+* How to start a development environment
 * Technologies used
 * Link to live site
 * Link to Wiki docs
 ## Bonus Features
 * Feature 6: Product Categories
-*  Feature 7: User Favorites
