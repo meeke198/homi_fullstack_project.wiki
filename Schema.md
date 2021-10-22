@@ -58,7 +58,7 @@
 * association: has_many cart_items
 * association: belongs_to user
 
-## cartItems
+## cart_items
 
 | Column name | Data type| Details                                |
 |-------------|----------|----------------------------------------|
