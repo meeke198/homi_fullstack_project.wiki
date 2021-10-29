@@ -31,9 +31,9 @@
 | `seller_id`           | integer   | not null,indexed,unique, foreign key|
 | `created_at`          | datetime  | not null                            |
 | `updated_at`          | datetime  | not null                            |
-* index on: category_id, uneque: true
-* index on: seller_id, uneque: true
+* index on: category_id, unique: true
 * `category_id` references `category`
+* index on: seller_id, unique: true
 * `seller_id` references `users`
 * association: belongs_to seller
 * association: has_many reviews
@@ -73,8 +73,8 @@
 | `updated_at`| datetime | not null                               |
 
 * index on: cart_id, unique: true
-* index on: product_id, unique: true
 * `cart_id` references `cart`
+* index on: product_id, unique: true
 * `product_id` references `products`
 * association: belongs_to product
 * association: has_one cart
@@ -93,8 +93,8 @@
 | `updated_at`  | datetime  | not null                               |
 
 * index on: product_id, unique: true
+* `product_id` references `products`
 * index on: reviewer_id, unique: true
 * `reviewer_id` references `users`
-* `product_id` references `products`
 * association: belongs_to reviewer
 * association: belongs_to product
