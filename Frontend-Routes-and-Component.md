@@ -5,7 +5,7 @@
         * NavLinks
      * [ Main Component ]
 
-The following routes will be defined in the Web Component, and will render the components as the [Main Component] above. 
+The following routes will be defined in the Web Component and will render the components as the [Main Component] above. 
 ### If logged in:
 
 * `/`  
@@ -23,14 +23,18 @@ The following routes will be defined in the Web Component, and will render the c
     * `CartIndexItem.` 
 
 ### If not logged in:
-/
-`SplashContent`
-* `/`  
-  * Splash
-* `/login`
-  * `LoginForm`
-* `/signup`
-  * `SessionForm` 
+* `/`
+   * `SplashContent`
+     * LoginHeader
+     * SignUpHeader
+
+* `/products` 
+  * `ProducsIndex`
+  * `ProductIndexItem`
+
+* `/products/:productId`   
+  * `ProductShow`
+  * `ProductReviewsIndex.` 
 
 ### Modals:
 
