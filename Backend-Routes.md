@@ -1,33 +1,37 @@
 ## HTML
-* `GET /` `StaticPages#root`
-## ROUTES
+* `GET /` `StaticPagesController#root`
+## API Endpoints
 
-### users
+### `users`
 
 * `GET /api/users/:id` - return user's profile
 * `POST /api/users` - sign up new user
 
-### session
+### `session`
 
 * `POST /api/session` - log in user
 * `DELETE /api/session` - log out user
 
-### products
+### `products`
 
 * `GET /api/products` - return all product listings
 * `GET /api/products/:id` - return detailed view of individual product listing
 
-### cart_items
+### `category`
+
+* `GET /api/category` - return all category listings
+
+### `cart_items`
 
 * `POST /api/cart_items` - create cart item
 * `PUT /api/cart_items/:id` - update cart items in user's cart
 * `DELETE /api/cart_items/:id` - delete cart items in user's cart
 
-### carts
+### `cart`
 
 * `GET /api/carts/:id` - return individual user's cart
 
-### reviews
+### `reviews`
 
 * `POST /api/reviews/` - create new review
 * `PUT /api/reviews/:id` - edit existing review
