@@ -33,6 +33,8 @@
 | `updated_at`          | datetime  | not null                            |
 * index on: category_id, uneque: true
 * index on: seller_id, uneque: true
+* `category_id` references `category`seller_id
+* `seller_id` references `users`
 * association: belongs_to seller
 * association: has_many reviews
 
@@ -55,6 +57,7 @@
 | `updated_at`| datetime  | not null                       |
 
 * index on: user_id
+* `user_id` references `users`
 * association: has_many cart_items
 * association: belongs_to user
 
@@ -71,6 +74,8 @@
 
 * index on: cart_id, unique: true
 * index on: product_id, unique: true
+* `cart_id` references `cart`
+* `product_id` references `products`
 * association: belongs_to product
 * association: has_one cart
 
@@ -89,5 +94,7 @@
 
 * index on: product_id, unique: true
 * index on: reviewer_id, unique: true
+* `reviewer_id` references `users`
+* `product_id` references `products`
 * association: belongs_to reviewer
 * association: belongs_to product
