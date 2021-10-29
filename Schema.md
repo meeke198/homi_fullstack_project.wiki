@@ -74,6 +74,7 @@
 
 * index on: cart_id, unique: true
 * index on: product_id, unique: true
+* `cart_id` references `cart`
 * `product_id` references `products`
 * association: belongs_to product
 * association: has_one cart
@@ -92,8 +93,8 @@
 | `updated_at`  | datetime  | not null                               |
 
 * index on: product_id, unique: true
-* `product_id` references `products`
 * index on: reviewer_id, unique: true
+* `product_id` references `products`
 * `reviewer_id` references `users`
 * association: belongs_to reviewer
 * association: belongs_to product
