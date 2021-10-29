@@ -33,7 +33,7 @@
 | `updated_at`          | datetime  | not null                            |
 * index on: category_id, uneque: true
 * index on: seller_id, uneque: true
-* `category_id` references `category`seller_id
+* `category_id` references `category`
 * `seller_id` references `users`
 * association: belongs_to seller
 * association: has_many reviews
