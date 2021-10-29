@@ -66,17 +66,18 @@
                 content: "Worth the money, suitable for small room!",
                 rating: 5
             }
-         },
+         }
+     },
 
-        ui: {
-            loading: true/false
-        },
+     ui: {
+       loading: true/false
+     },
 
-        errors: {
-            login: ["Incorrect username or password. Please try again."]
-        },
+     errors: {
+       login: ["Incorrect username or password. Please try again."]
+     },
 
-        session: {
-            currentUserId: 3
-        }
+     session: {
+       currentUserId: 3
+     }
 }
