@@ -7,7 +7,6 @@
                 name: "Leo Nguyen",
                 email: "leonguyen198@gmail.com",
                 birthday: 08/19/1991
-
             },
             2: {
                 id: 2,
@@ -36,6 +35,13 @@
             },
         },
         
+        category: {
+            1: {
+                id: 1,
+                categoryName: "Wall decor"
+            },
+        },
+
         cart: {
             1: {
                 id: 1,
