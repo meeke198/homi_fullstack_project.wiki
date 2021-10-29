@@ -32,8 +32,8 @@
 | `created_at`          | datetime  | not null                            |
 | `updated_at`          | datetime  | not null                            |
 * index on: category_id, unique: true
-* `category_id` references `category`
 * index on: seller_id, unique: true
+* `category_id` references `category`
 * `seller_id` references `users`
 * association: belongs_to seller
 * association: has_many reviews
@@ -73,7 +73,6 @@
 | `updated_at`| datetime | not null                               |
 
 * index on: cart_id, unique: true
-* `cart_id` references `cart`
 * index on: product_id, unique: true
 * `product_id` references `products`
 * association: belongs_to product
