@@ -31,7 +31,7 @@
                 categoryId: 1,
                 laborEstimate: 10 hours,
                 imageUrl: "./assets/imgages/lifted_top_table.jpg",
-                price: 150
+                price: 150,
                 sellerId: 1
             },
         },
@@ -48,7 +48,7 @@
                 id: 1,
                 cartId: 1,
                 productId: 1,
-                quantity: 1,
+                quantity: 1
             },
             2: {
                 id: 2,
