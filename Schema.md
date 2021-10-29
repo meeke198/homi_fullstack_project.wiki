@@ -1,5 +1,5 @@
 # Postgres Database Schema
-## users
+## `users`
 
 | Column name       | Data type | Details                   |
 |-------------------|-----------|---------------------------|
@@ -18,7 +18,7 @@
 * association: has_many products_listings
 * association: has_many reviews
 
-##  products
+##  `products`
 | Column name           | Data type | Details                             |
 |-----------------------|-----------|-------------------------------------|
 | `id`                  | integer   | not null, primary key               |
@@ -38,7 +38,7 @@
 * association: belongs_to seller
 * association: has_many reviews
 
-## category
+## `category`
 | Column name     | Data type | Details               |
 |-----------------|-----------|-----------------------|
 | `id`            | integer   | not null, primary key |
@@ -48,7 +48,7 @@
 
 * association: has_many products
 
-## cart
+## `cart`
 | Column name | Data type | Details                        |
 |-------------|-----------|--------------------------------|
 | `id`        | integer   | not null, primary key          |
@@ -80,7 +80,7 @@
 * association: has_one cart
 
 
-## reviews
+## `reviews`
 
 | Column name   | Data type | Details                                |
 |---------------|-----------|----------------------------------------|
