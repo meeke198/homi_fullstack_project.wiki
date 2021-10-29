@@ -5,20 +5,20 @@
             1: {
                 id: 1,
                 name: "Leo Nguyen",
-                email: "leonguyen198@gmail.com"
+                email: "leonguyen198@gmail.com",
                 birthday: 08/19/1991
 
             },
             2: {
                 id: 2,
                 name: "Chloe Tran",
-                email: "chloetran198@gmail.com"
+                email: "chloetran198@gmail.com",
                 birthday: 02/19/1992
             },
             3: {
                 id: 3,
                 name: "Mia Pham",
-                email: "miapham2201@gmail.com"
+                email: "miapham2201@gmail.com",
                 birthday: 01/22/1991
             }
         },
@@ -30,7 +30,7 @@
                 description: "Safe space funiture for living room",
                 categoryId: 1,
                 laborEstimate: 10 hours,
-                imageUrl: "./assets/imgages/lifted_top_table.jpg"
+                imageUrl: "./assets/imgages/lifted_top_table.jpg",
                 price: 150
                 sellerId: 1
             },
