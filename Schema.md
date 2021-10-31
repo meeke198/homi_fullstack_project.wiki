@@ -17,6 +17,7 @@
 * association: has_one cart
 * association: has_many products_listings
 * association: has_many reviews
+* association: has_many cart_items
 
 ##  `products`
 | Column name           | Data type | Details                             |
