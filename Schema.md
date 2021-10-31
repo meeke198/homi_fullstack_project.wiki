@@ -27,7 +27,7 @@
 | `labor_estimate`      | string    | not null                            |
 | `price`               | integer   | not null                            |
 | `image_url`           | string    | not null, indexed                   |
-| `description`         | text      | not null, limit 200                 |
+| `description`         | text      | not null, limit 300                 |
 | `seller_id`           | integer   | not null,indexed,unique, foreign key|
 | `created_at`          | datetime  | not null                            |
 | `updated_at`          | datetime  | not null                            |
