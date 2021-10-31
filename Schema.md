@@ -33,12 +33,12 @@
 | `updated_at`          | datetime  | not null                            |
 * index on: category_id, unique: true
 * index on: seller_id, unique: true
-* `category_id` references `category`
+* `category_id` references `categories`
 * `seller_id` references `users`
 * association: belongs_to seller
 * association: has_many reviews
 
-## `category`
+## `categories`
 | Column name     | Data type | Details               |
 |-----------------|-----------|-----------------------|
 | `id`            | integer   | not null, primary key |
@@ -48,7 +48,7 @@
 
 * association: has_many products
 
-## `cart`
+## `carts`
 | Column name | Data type | Details                        |
 |-------------|-----------|--------------------------------|
 | `id`        | integer   | not null, primary key          |
@@ -74,7 +74,7 @@
 
 * index on: cart_id, unique: true
 * index on: product_id, unique: true
-* `cart_id` references `cart`
+* `cart_id` references `carts`
 * `product_id` references `products`
 * association: belongs_to product
 * association: has_one cart
