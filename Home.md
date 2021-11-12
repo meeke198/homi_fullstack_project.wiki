@@ -1,5 +1,5 @@
 Welcome to the homi_fullstack_project wiki!
-+ Homi Heroku() (this link I don't know yet either :D)
++ [Homi Heroku](https://homi198.herokuapp.com/#/)
 + [MVP List](https://github.com/meeke198/homi_fullstack_project/wiki/MVP-List)
 + [Database Schema](https://github.com/meeke198/homi_fullstack_project/wiki/Schema)
 + [Backend routes](https://github.com/meeke198/homi_fullstack_project/wiki/Backend-Routes) 
