@@ -16,10 +16,7 @@
 
 * `GET /api/products` - return all product listings
 * `GET /api/products/:id` - return detailed view of individual product listing
-
-### `category`
-
-* `GET /api/category` - return all category listings
+* `GET /api/products/categories/:id` - return view of catergorized product listing
 
 ### `cart_items`
 
