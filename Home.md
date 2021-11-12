@@ -5,4 +5,3 @@ Welcome to the homi_fullstack_project wiki!
 + [Backend routes](https://github.com/meeke198/homi_fullstack_project/wiki/Backend-Routes) 
 + [Sample State](https://github.com/meeke198/homi_fullstack_project/wiki/Sample-State)
 + [Frontend routes & Components Hierarchy](https://github.com/meeke198/homi_fullstack_project/wiki/Frontend-Routes-and-Component)
-+ Wireframes 
