@@ -4,23 +4,34 @@
      * NavBar
         * NavLinks
      * [ Main Component ]
+     * Footer
 
-The following routes will be defined in the Web Component and will render the components as the [Main Component] above. 
+The following routes will be defined in the Web Components and will render the components as the [Main Component] above. 
 ### If logged in:
 
 * `/`  
   * SplashContent
-* `/logout`
-  * `SessionForm`
 * `/products`
   * `ProductIndex`
     * `ProductIndexItem.`
+* `/products/:productId`
+  * `ProductShow`
+* `/products/categories/:category`
+  * `Category`
 * `/products/:productId`   
   * `ProductShow`
   * `ProductReviewsIndex.` 
-* `/cart` 
-  * `CartIndex.` 
+* `/cart_items` 
+  * `CartItemIndex.` 
     * `CartIndexItem.` 
+* `/reviews/new`
+  * `ReviewForm`
+* `/reviews/reviewId/edit`
+  * `EditReview`
+* `/users/profile`
+  * `Profile`
+* `/order_confirmation`
+  * `OrderConfirm`
 
 ### If not logged in:
 * `/`
@@ -38,6 +49,5 @@ The following routes will be defined in the Web Component and will render the co
 
 ### Modals:
 
-* signin
-* signup
-* checkout
+* Login
+* Signup
